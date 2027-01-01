@@ -1,0 +1,938 @@
+month,series,value,source_id
+2023-01-01,Cash and deposits ($B),10.6,4
+2023-02-01,Cash and deposits ($B),10.0,4
+2023-03-01,Cash and deposits ($B),10.4,4
+2023-04-01,Cash and deposits ($B),9.9,4
+2023-05-01,Cash and deposits ($B),10.5,4
+2023-06-01,Cash and deposits ($B),10.8,4
+2023-07-01,Cash and deposits ($B),10.7,4
+2023-08-01,Cash and deposits ($B),9.8,4
+2023-09-01,Cash and deposits ($B),9.2,4
+2023-10-01,Cash and deposits ($B),9.0,3
+2023-11-01,Cash and deposits ($B),9.5,3
+2023-12-01,Cash and deposits ($B),10.2,3
+2024-01-01,Cash and deposits ($B),9.6,3
+2024-02-01,Cash and deposits ($B),10.1,3
+2024-03-01,Cash and deposits ($B),10.4,3
+2024-04-01,Cash and deposits ($B),10.4,3
+2024-05-01,Cash and deposits ($B),10.3,3
+2024-06-01,Cash and deposits ($B),10.3,3
+2024-07-01,Cash and deposits ($B),9.4,3
+2024-08-01,Cash and deposits ($B),9.7,3
+2024-09-01,Cash and deposits ($B),11.2,3
+2024-10-01,Cash and deposits ($B),11.3,2
+2024-11-01,Cash and deposits ($B),11.3,2
+2024-12-01,Cash and deposits ($B),10.0,2
+2025-01-01,Cash and deposits ($B),10.7,2
+2025-02-01,Cash and deposits ($B),9.9,2
+2025-03-01,Cash and deposits ($B),9.7,2
+2025-04-01,Cash and deposits ($B),11.4,2
+2025-05-01,Cash and deposits ($B),12.1,2
+2025-06-01,Cash and deposits ($B),14.0,2
+2025-07-01,Cash and deposits ($B),14.6,2
+2025-08-01,Cash and deposits ($B),14.3,2
+2025-09-01,Cash and deposits ($B),14.3,2
+2025-10-01,Cash and deposits ($B),14.7,1
+2025-11-01,Cash and deposits ($B),12.1,1
+2025-12-01,Cash and deposits ($B),11.0,1
+2026-01-01,Cash and deposits ($B),11.7,1
+2026-02-01,Cash and deposits ($B),16.5,1
+2026-03-01,Cash and deposits ($B),16.7,1
+2026-04-01,Cash and deposits ($B),18.1,1
+2026-05-01,Cash and deposits ($B),18.6,1
+2026-06-01,Cash and deposits ($B),18.7,1
+2026-07-01,Cash and deposits ($B),19.5,1
+2026-08-01,Cash and deposits ($B),19.6,1
+2026-09-01,Cash and deposits ($B),20.4,1
+2026-10-01,Cash and deposits ($B),16.4,1
+2026-11-01,Cash and deposits ($B),18.3,1
+2021-01-01,Cash sweep ($B),2.2,4
+2021-02-01,Cash sweep ($B),1.7,4
+2021-03-01,Cash sweep ($B),1.6,4
+2021-04-01,Cash sweep ($B),2.0,4
+2021-05-01,Cash sweep ($B),2.1,4
+2021-06-01,Cash sweep ($B),2.3,4
+2021-07-01,Cash sweep ($B),2.3,4
+2021-08-01,Cash sweep ($B),2.3,4
+2021-09-01,Cash sweep ($B),2.1,4
+2021-10-01,Cash sweep ($B),2.5,4
+2021-11-01,Cash sweep ($B),2.3,4
+2021-12-01,Cash sweep ($B),2.1,4
+2022-01-01,Cash sweep ($B),2.1,4
+2022-02-01,Cash sweep ($B),2.1,4
+2022-03-01,Cash sweep ($B),2.3,4
+2022-04-01,Cash sweep ($B),1.9,4
+2022-05-01,Cash sweep ($B),2.3,4
+2022-06-01,Cash sweep ($B),2.4,4
+2022-07-01,Cash sweep ($B),2.5,4
+2022-08-01,Cash sweep ($B),2.6,4
+2022-09-01,Cash sweep ($B),3.0,4
+2022-10-01,Cash sweep ($B),3.8,4
+2022-11-01,Cash sweep ($B),5.0,4
+2022-12-01,Cash sweep ($B),5.8,4
+2023-01-01,Cash sweep ($B),7.1,4
+2023-02-01,Cash sweep ($B),8.0,4
+2023-03-01,Cash sweep ($B),8.9,4
+2023-04-01,Cash sweep ($B),9.6,4
+2023-05-01,Cash sweep ($B),11.2,4
+2023-06-01,Cash sweep ($B),11.9,4
+2023-07-01,Cash sweep ($B),12.7,4
+2023-08-01,Cash sweep ($B),13.3,4
+2023-09-01,Cash sweep ($B),13.6,4
+2023-10-01,Cash sweep ($B),13.9,3
+2023-11-01,Cash sweep ($B),15.2,3
+2023-12-01,Cash sweep ($B),16.4,3
+2024-01-01,Cash sweep ($B),16.8,3
+2024-02-01,Cash sweep ($B),18.1,3
+2024-03-01,Cash sweep ($B),19.0,3
+2024-04-01,Cash sweep ($B),19.1,3
+2024-05-01,Cash sweep ($B),20.3,3
+2024-06-01,Cash sweep ($B),20.9,3
+2024-07-01,Cash sweep ($B),21.8,3
+2024-08-01,Cash sweep ($B),22.8,3
+2024-09-01,Cash sweep ($B),24.5,3
+2024-10-01,Cash sweep ($B),25.5,2
+2024-11-01,Cash sweep ($B),26.5,2
+2024-12-01,Cash sweep ($B),26.1,2
+2025-01-01,Cash sweep ($B),26.3,2
+2025-02-01,Cash sweep ($B),26.2,2
+2025-03-01,Cash sweep ($B),28.2,2
+2025-04-01,Cash sweep ($B),28.9,2
+2025-05-01,Cash sweep ($B),30.8,2
+2025-06-01,Cash sweep ($B),32.7,2
+2025-07-01,Cash sweep ($B),33.6,2
+2025-08-01,Cash sweep ($B),34.1,2
+2025-09-01,Cash sweep ($B),35.4,2
+2025-10-01,Cash sweep ($B),34.2,1
+2025-11-01,Cash sweep ($B),32.5,1
+2025-12-01,Cash sweep ($B),32.8,1
+2026-01-01,Cash sweep ($B),31.5,1
+2026-02-01,Cash sweep ($B),25.8,1
+2026-03-01,Cash sweep ($B),26.0,1
+2026-04-01,Cash sweep ($B),27.6,1
+2026-05-01,Cash sweep ($B),28.8,1
+2026-06-01,Cash sweep ($B),29.7,1
+2026-07-01,Cash sweep ($B),29.2,1
+2026-08-01,Cash sweep ($B),31.2,1
+2026-09-01,Cash sweep ($B),32.3,1
+2026-10-01,Cash sweep ($B),30.8,1
+2026-11-01,Cash sweep ($B),30.0,1
+2021-01-01,Crypto traded ($B),33.7,4
+2021-02-01,Crypto traded ($B),37.7,4
+2021-03-01,Crypto traded ($B),16.2,4
+2021-04-01,Crypto traded ($B),75.5,4
+2021-05-01,Crypto traded ($B),127.2,4
+2021-06-01,Crypto traded ($B),30.3,4
+2021-07-01,Crypto traded ($B),13.4,4
+2021-08-01,Crypto traded ($B),21.8,4
+2021-09-01,Crypto traded ($B),15.5,4
+2021-10-01,Crypto traded ($B),18.0,4
+2021-11-01,Crypto traded ($B),14.9,4
+2021-12-01,Crypto traded ($B),11.4,4
+2022-01-01,Crypto traded ($B),9.1,4
+2022-02-01,Crypto traded ($B),7.2,4
+2022-03-01,Crypto traded ($B),7.2,4
+2022-04-01,Crypto traded ($B),6.9,4
+2022-05-01,Crypto traded ($B),6.6,4
+2022-06-01,Crypto traded ($B),5.5,4
+2022-07-01,Crypto traded ($B),5.5,4
+2022-08-01,Crypto traded ($B),5.3,4
+2022-09-01,Crypto traded ($B),3.6,4
+2022-10-01,Crypto traded ($B),3.5,4
+2022-11-01,Crypto traded ($B),5.7,4
+2022-12-01,Crypto traded ($B),1.9,4
+2023-01-01,Crypto traded ($B),3.7,4
+2023-02-01,Crypto traded ($B),3.5,4
+2023-03-01,Crypto traded ($B),3.9,4
+2023-04-01,Crypto traded ($B),3.7,4
+2023-05-01,Crypto traded ($B),2.1,4
+2023-06-01,Crypto traded ($B),3.3,4
+2023-07-01,Crypto traded ($B),3.4,4
+2023-08-01,Crypto traded ($B),2.2,4
+2023-09-01,Crypto traded ($B),1.2,4
+2023-10-01,Crypto traded ($B),2.3,3
+2023-11-01,Crypto traded ($B),4.0,3
+2023-12-01,Crypto traded ($B),6.5,3
+2024-01-01,Crypto traded ($B),5.9,3
+2024-02-01,Crypto traded ($B),6.5,3
+2024-03-01,Crypto traded ($B),23.6,3
+2024-04-01,Crypto traded ($B),10.1,3
+2024-05-01,Crypto traded ($B),7.1,3
+2024-06-01,Crypto traded ($B),4.3,3
+2024-07-01,Crypto traded ($B),5.3,3
+2024-08-01,Crypto traded ($B),5.4,3
+2024-09-01,Crypto traded ($B),3.7,3
+2024-10-01,Crypto traded ($B),5.6,2
+2024-11-01,Crypto traded ($B),35.2,2
+2024-12-01,Crypto traded ($B),30.2,2
+2025-01-01,Crypto traded ($B),20.4,2
+2025-02-01,Crypto traded ($B),14.4,2
+2025-03-01,Crypto traded ($B),11.3,2
+2025-04-01,Crypto traded ($B),8.6,2
+2025-05-01,Crypto traded ($B),11.7,2
+2025-06-01,Crypto traded ($B),14.7,2
+2025-07-01,Crypto traded ($B),28.7,2
+2025-08-01,Crypto traded ($B),28.1,2
+2025-09-01,Crypto traded ($B),23.5,2
+2025-10-01,Crypto traded ($B),32.5,1
+2025-11-01,Crypto traded ($B),28.6,1
+2025-12-01,Crypto traded ($B),21.2,1
+2026-01-01,Crypto traded ($B),22.9,1
+2026-02-01,Crypto traded ($B),25.0,1
+2026-03-01,Crypto traded ($B),17.8,1
+2026-04-01,Crypto traded ($B),11.9,1
+2026-05-01,Crypto traded ($B),12.2,1
+2026-06-01,Crypto traded ($B),16.3,1
+2026-07-01,Crypto traded ($B),10.9,1
+2026-08-01,Crypto traded ($B),17.5,1
+2026-09-01,Crypto traded ($B),21.4,1
+2026-10-01,Crypto traded ($B),17.0,1
+2026-11-01,Crypto traded ($B),14.9,1
+2021-01-01,Equities traded ($B),179.7,4
+2021-02-01,Equities traded ($B),171.7,4
+2021-03-01,Equities traded ($B),134.3,4
+2021-04-01,Equities traded ($B),81.5,4
+2021-05-01,Equities traded ($B),65.4,4
+2021-06-01,Equities traded ($B),109.1,4
+2021-07-01,Equities traded ($B),73.4,4
+2021-08-01,Equities traded ($B),73.3,4
+2021-09-01,Equities traded ($B),71.5,4
+2021-10-01,Equities traded ($B),79.3,4
+2021-11-01,Equities traded ($B),96.9,4
+2021-12-01,Equities traded ($B),63.6,4
+2022-01-01,Equities traded ($B),60.5,4
+2022-02-01,Equities traded ($B),56.9,4
+2022-03-01,Equities traded ($B),71.4,4
+2022-04-01,Equities traded ($B),54.7,4
+2022-05-01,Equities traded ($B),58.2,4
+2022-06-01,Equities traded ($B),50.1,4
+2022-07-01,Equities traded ($B),48.8,4
+2022-08-01,Equities traded ($B),66.0,4
+2022-09-01,Equities traded ($B),46.5,4
+2022-10-01,Equities traded ($B),46.7,4
+2022-11-01,Equities traded ($B),44.7,4
+2022-12-01,Equities traded ($B),38.6,4
+2023-01-01,Equities traded ($B),46.0,4
+2023-02-01,Equities traded ($B),57.3,4
+2023-03-01,Equities traded ($B),56.8,4
+2023-04-01,Equities traded ($B),38.9,4
+2023-05-01,Equities traded ($B),49.4,4
+2023-06-01,Equities traded ($B),66.9,4
+2023-07-01,Equities traded ($B),69.2,4
+2023-08-01,Equities traded ($B),59.8,4
+2023-09-01,Equities traded ($B),44.2,4
+2023-10-01,Equities traded ($B),50.8,3
+2023-11-01,Equities traded ($B),52.9,3
+2023-12-01,Equities traded ($B),63.2,3
+2024-01-01,Equities traded ($B),59.3,3
+2024-02-01,Equities traded ($B),80.9,3
+2024-03-01,Equities traded ($B),84.7,3
+2024-04-01,Equities traded ($B),70.7,3
+2024-05-01,Equities traded ($B),86.8,3
+2024-06-01,Equities traded ($B),86.1,3
+2024-07-01,Equities traded ($B),104.4,3
+2024-08-01,Equities traded ($B),96.2,3
+2024-09-01,Equities traded ($B),85.5,3
+2024-10-01,Equities traded ($B),126.4,2
+2024-11-01,Equities traded ($B),147.1,2
+2024-12-01,Equities traded ($B),149.8,2
+2025-01-01,Equities traded ($B),144.7,2
+2025-02-01,Equities traded ($B),142.9,2
+2025-03-01,Equities traded ($B),125.6,2
+2025-04-01,Equities traded ($B),157.8,2
+2025-05-01,Equities traded ($B),180.5,2
+2025-06-01,Equities traded ($B),179.1,2
+2025-07-01,Equities traded ($B),209.1,2
+2025-08-01,Equities traded ($B),199.2,2
+2025-09-01,Equities traded ($B),238.8,2
+2025-10-01,Equities traded ($B),320.1,1
+2025-11-01,Equities traded ($B),201.5,1
+2025-12-01,Equities traded ($B),188.6,1
+2026-01-01,Equities traded ($B),227.3,1
+2026-02-01,Equities traded ($B),194.4,1
+2026-03-01,Equities traded ($B),216.1,1
+2026-04-01,Equities traded ($B),248.5,1
+2026-05-01,Equities traded ($B),315.3,1
+2026-06-01,Equities traded ($B),392.0,1
+2026-07-01,Equities traded ($B),332.8,1
+2026-08-01,Equities traded ($B),335.4,1
+2026-09-01,Equities traded ($B),323.6,1
+2026-10-01,Equities traded ($B),325.5,1
+2026-11-01,Equities traded ($B),348.0,1
+2024-10-01,Event contracts (B),0.1,2
+2024-11-01,Event contracts (B),0.5,2
+2024-12-01,Event contracts (B),0.0,2
+2025-01-01,Event contracts (B),0.0,2
+2025-02-01,Event contracts (B),0.0,2
+2025-03-01,Event contracts (B),0.3,2
+2025-04-01,Event contracts (B),0.2,2
+2025-05-01,Event contracts (B),0.3,2
+2025-06-01,Event contracts (B),0.4,2
+2025-07-01,Event contracts (B),0.3,2
+2025-08-01,Event contracts (B),0.3,2
+2025-09-01,Event contracts (B),1.7,2
+2025-10-01,Event contracts (B),2.5,1
+2025-11-01,Event contracts (B),3.0,1
+2025-12-01,Event contracts (B),2.9,1
+2026-01-01,Event contracts (B),3.4,1
+2026-02-01,Event contracts (B),2.4,1
+2026-03-01,Event contracts (B),3.0,1
+2026-04-01,Event contracts (B),3.2,1
+2026-05-01,Event contracts (B),3.9,1
+2026-06-01,Event contracts (B),6.4,1
+2026-07-01,Event contracts (B),6.1,1
+2026-08-01,Event contracts (B),4.7,1
+2026-09-01,Event contracts (B),5.6,1
+2026-10-01,Event contracts (B),5.9,1
+2026-11-01,Event contracts (B),6.5,1
+2021-01-01,Funded customers (M),15.0,4
+2021-02-01,Funded customers (M),17.8,4
+2021-03-01,Funded customers (M),18.0,4
+2021-04-01,Funded customers (M),20.1,4
+2021-05-01,Funded customers (M),22.3,4
+2021-06-01,Funded customers (M),22.5,4
+2021-07-01,Funded customers (M),22.4,4
+2021-08-01,Funded customers (M),22.4,4
+2021-09-01,Funded customers (M),22.3,4
+2021-10-01,Funded customers (M),22.5,4
+2021-11-01,Funded customers (M),22.7,4
+2021-12-01,Funded customers (M),22.7,4
+2022-01-01,Funded customers (M),22.7,4
+2022-02-01,Funded customers (M),22.8,4
+2022-03-01,Funded customers (M),22.8,4
+2022-04-01,Funded customers (M),22.8,4
+2022-05-01,Funded customers (M),22.8,4
+2022-06-01,Funded customers (M),22.9,4
+2022-07-01,Funded customers (M),22.9,4
+2022-08-01,Funded customers (M),22.9,4
+2022-09-01,Funded customers (M),22.9,4
+2022-10-01,Funded customers (M),22.9,4
+2022-11-01,Funded customers (M),23.0,4
+2022-12-01,Funded customers (M),23.0,4
+2023-01-01,Funded customers (M),23.0,4
+2023-02-01,Funded customers (M),23.1,4
+2023-03-01,Funded customers (M),23.1,4
+2023-04-01,Funded customers (M),23.1,4
+2023-05-01,Funded customers (M),23.1,4
+2023-06-01,Funded customers (M),23.2,4
+2023-07-01,Funded customers (M),23.2,4
+2023-08-01,Funded customers (M),23.2,4
+2023-09-01,Funded customers (M),23.3,4
+2023-10-01,Funded customers (M),23.3,3
+2023-11-01,Funded customers (M),23.3,3
+2023-12-01,Funded customers (M),23.4,3
+2024-01-01,Funded customers (M),23.5,3
+2024-02-01,Funded customers (M),23.6,3
+2024-03-01,Funded customers (M),23.9,3
+2024-04-01,Funded customers (M),24.0,3
+2024-05-01,Funded customers (M),24.1,3
+2024-06-01,Funded customers (M),24.2,3
+2024-07-01,Funded customers (M),24.2,3
+2024-08-01,Funded customers (M),24.3,3
+2024-09-01,Funded customers (M),24.3,3
+2024-10-01,Funded customers (M),24.4,2
+2024-11-01,Funded customers (M),24.8,2
+2024-12-01,Funded customers (M),25.2,2
+2025-01-01,Funded customers (M),25.5,2
+2025-02-01,Funded customers (M),25.6,2
+2025-03-01,Funded customers (M),25.8,2
+2025-04-01,Funded customers (M),25.9,2
+2025-05-01,Funded customers (M),25.9,2
+2025-06-01,Funded customers (M),26.5,2
+2025-07-01,Funded customers (M),26.7,2
+2025-08-01,Funded customers (M),26.7,2
+2025-09-01,Funded customers (M),26.8,2
+2025-10-01,Funded customers (M),27.1,1
+2025-11-01,Funded customers (M),26.9,1
+2025-12-01,Funded customers (M),27.0,1
+2026-01-01,Funded customers (M),27.2,1
+2026-02-01,Funded customers (M),27.4,1
+2026-03-01,Funded customers (M),27.4,1
+2026-04-01,Funded customers (M),27.6,1
+2026-05-01,Funded customers (M),27.7,1
+2026-06-01,Funded customers (M),28.4,1
+2026-07-01,Funded customers (M),28.5,1
+2026-08-01,Funded customers (M),28.6,1
+2026-09-01,Funded customers (M),28.7,1
+2026-10-01,Funded customers (M),28.9,1
+2026-11-01,Funded customers (M),28.8,1
+2026-09-01,IBKR margin loans ($B),105.2,42
+2026-10-01,IBKR margin loans ($B),106.8,42
+2026-11-01,IBKR margin loans ($B),91.8,42
+2021-01-01,Margin loans ($B),4.5,4
+2021-02-01,Margin loans ($B),5.4,4
+2021-03-01,Margin loans ($B),5.3,4
+2021-04-01,Margin loans ($B),5.2,4
+2021-05-01,Margin loans ($B),5.1,4
+2021-06-01,Margin loans ($B),5.4,4
+2021-07-01,Margin loans ($B),5.6,4
+2021-08-01,Margin loans ($B),5.6,4
+2021-09-01,Margin loans ($B),6.1,4
+2021-10-01,Margin loans ($B),6.0,4
+2021-11-01,Margin loans ($B),6.6,4
+2021-12-01,Margin loans ($B),6.5,4
+2022-01-01,Margin loans ($B),5.5,4
+2022-02-01,Margin loans ($B),5.3,4
+2022-03-01,Margin loans ($B),5.3,4
+2022-04-01,Margin loans ($B),5.2,4
+2022-05-01,Margin loans ($B),4.2,4
+2022-06-01,Margin loans ($B),4.1,4
+2022-07-01,Margin loans ($B),4.0,4
+2022-08-01,Margin loans ($B),4.2,4
+2022-09-01,Margin loans ($B),4.1,4
+2022-10-01,Margin loans ($B),3.8,4
+2022-11-01,Margin loans ($B),3.5,4
+2022-12-01,Margin loans ($B),3.1,4
+2023-01-01,Margin loans ($B),3.0,4
+2023-02-01,Margin loans ($B),3.3,4
+2023-03-01,Margin loans ($B),3.1,4
+2023-04-01,Margin loans ($B),3.1,4
+2023-05-01,Margin loans ($B),3.1,4
+2023-06-01,Margin loans ($B),3.3,4
+2023-07-01,Margin loans ($B),3.4,4
+2023-08-01,Margin loans ($B),3.5,4
+2023-09-01,Margin loans ($B),3.6,4
+2023-10-01,Margin loans ($B),3.5,3
+2023-11-01,Margin loans ($B),3.4,3
+2023-12-01,Margin loans ($B),3.5,3
+2024-01-01,Margin loans ($B),3.6,3
+2024-02-01,Margin loans ($B),3.8,3
+2024-03-01,Margin loans ($B),4.1,3
+2024-04-01,Margin loans ($B),4.1,3
+2024-05-01,Margin loans ($B),4.5,3
+2024-06-01,Margin loans ($B),5.0,3
+2024-07-01,Margin loans ($B),5.4,3
+2024-08-01,Margin loans ($B),5.5,3
+2024-09-01,Margin loans ($B),5.5,3
+2024-10-01,Margin loans ($B),6.2,2
+2024-11-01,Margin loans ($B),6.8,2
+2024-12-01,Margin loans ($B),7.9,2
+2025-01-01,Margin loans ($B),8.3,2
+2025-02-01,Margin loans ($B),8.7,2
+2025-03-01,Margin loans ($B),8.8,2
+2025-04-01,Margin loans ($B),8.4,2
+2025-05-01,Margin loans ($B),9.0,2
+2025-06-01,Margin loans ($B),9.5,2
+2025-07-01,Margin loans ($B),11.4,2
+2025-08-01,Margin loans ($B),12.5,2
+2025-09-01,Margin loans ($B),13.9,2
+2025-10-01,Margin loans ($B),16.5,1
+2025-11-01,Margin loans ($B),16.8,1
+2025-12-01,Margin loans ($B),16.8,1
+2026-01-01,Margin loans ($B),18.4,1
+2026-02-01,Margin loans ($B),17.2,1
+2026-03-01,Margin loans ($B),17.0,1
+2026-04-01,Margin loans ($B),18.0,1
+2026-05-01,Margin loans ($B),19.5,1
+2026-06-01,Margin loans ($B),21.6,1
+2026-07-01,Margin loans ($B),20.7,1
+2026-08-01,Margin loans ($B),21.5,1
+2026-09-01,Margin loans ($B),22.1,1
+2026-10-01,Margin loans ($B),22.9,1
+2026-11-01,Margin loans ($B),19.5,1
+2021-01-01,Net deposits ($B),6.6,4
+2021-02-01,Net deposits ($B),0.8,4
+2021-03-01,Net deposits ($B),3.2,4
+2021-04-01,Net deposits ($B),4.3,4
+2021-05-01,Net deposits ($B),4.7,4
+2021-06-01,Net deposits ($B),0.9,4
+2021-07-01,Net deposits ($B),0.7,4
+2021-08-01,Net deposits ($B),0.6,4
+2021-09-01,Net deposits ($B),0.9,4
+2021-10-01,Net deposits ($B),0.5,4
+2021-11-01,Net deposits ($B),1.9,4
+2021-12-01,Net deposits ($B),2.0,4
+2022-01-01,Net deposits ($B),2.9,4
+2022-02-01,Net deposits ($B),1.6,4
+2022-03-01,Net deposits ($B),1.2,4
+2022-04-01,Net deposits ($B),1.2,4
+2022-05-01,Net deposits ($B),2.5,4
+2022-06-01,Net deposits ($B),1.5,4
+2022-07-01,Net deposits ($B),0.7,4
+2022-08-01,Net deposits ($B),0.8,4
+2022-09-01,Net deposits ($B),1.2,4
+2022-10-01,Net deposits ($B),1.6,4
+2022-11-01,Net deposits ($B),1.7,4
+2022-12-01,Net deposits ($B),1.5,4
+2023-01-01,Net deposits ($B),1.4,4
+2023-02-01,Net deposits ($B),1.5,4
+2023-03-01,Net deposits ($B),1.5,4
+2023-04-01,Net deposits ($B),1.4,4
+2023-05-01,Net deposits ($B),1.6,4
+2023-06-01,Net deposits ($B),1.1,4
+2023-07-01,Net deposits ($B),1.4,4
+2023-08-01,Net deposits ($B),1.6,4
+2023-09-01,Net deposits ($B),1.0,4
+2023-10-01,Net deposits ($B),1.0,3
+2023-11-01,Net deposits ($B),1.4,3
+2023-12-01,Net deposits ($B),2.2,3
+2024-01-01,Net deposits ($B),3.8,3
+2024-02-01,Net deposits ($B),3.6,3
+2024-03-01,Net deposits ($B),3.8,3
+2024-04-01,Net deposits ($B),4.9,3
+2024-05-01,Net deposits ($B),3.6,3
+2024-06-01,Net deposits ($B),4.7,3
+2024-07-01,Net deposits ($B),4.2,3
+2024-08-01,Net deposits ($B),3.3,3
+2024-09-01,Net deposits ($B),2.5,3
+2024-10-01,Net deposits ($B),5.2,2
+2024-11-01,Net deposits ($B),5.6,2
+2024-12-01,Net deposits ($B),5.3,2
+2025-01-01,Net deposits ($B),5.6,2
+2025-02-01,Net deposits ($B),4.8,2
+2025-03-01,Net deposits ($B),7.6,2
+2025-04-01,Net deposits ($B),6.8,2
+2025-05-01,Net deposits ($B),3.5,2
+2025-06-01,Net deposits ($B),3.5,2
+2025-07-01,Net deposits ($B),6.4,2
+2025-08-01,Net deposits ($B),4.8,2
+2025-09-01,Net deposits ($B),9.2,2
+2025-10-01,Net deposits ($B),5.6,1
+2025-11-01,Net deposits ($B),7.1,1
+2025-12-01,Net deposits ($B),3.2,1
+2026-01-01,Net deposits ($B),4.5,1
+2026-02-01,Net deposits ($B),5.6,1
+2026-03-01,Net deposits ($B),7.6,1
+2026-04-01,Net deposits ($B),6.0,1
+2026-05-01,Net deposits ($B),5.6,1
+2026-06-01,Net deposits ($B),10.1,1
+2026-07-01,Net deposits ($B),5.6,1
+2026-08-01,Net deposits ($B),4.0,1
+2026-09-01,Net deposits ($B),6.1,1
+2026-10-01,Net deposits ($B),15.1,1
+2026-11-01,Net deposits ($B),9.0,1
+2021-01-01,Options contracts (M),107.3,4
+2021-02-01,Options contracts (M),110.0,4
+2021-03-01,Options contracts (M),106.9,4
+2021-04-01,Options contracts (M),83.2,4
+2021-05-01,Options contracts (M),76.8,4
+2021-06-01,Options contracts (M),115.6,4
+2021-07-01,Options contracts (M),93.8,4
+2021-08-01,Options contracts (M),95.4,4
+2021-09-01,Options contracts (M),93.5,4
+2021-10-01,Options contracts (M),91.9,4
+2021-11-01,Options contracts (M),113.0,4
+2021-12-01,Options contracts (M),86.4,4
+2022-01-01,Options contracts (M),78.0,4
+2022-02-01,Options contracts (M),72.3,4
+2022-03-01,Options contracts (M),86.6,4
+2022-04-01,Options contracts (M),70.4,4
+2022-05-01,Options contracts (M),71.9,4
+2022-06-01,Options contracts (M),68.3,4
+2022-07-01,Options contracts (M),67.0,4
+2022-08-01,Options contracts (M),89.9,4
+2022-09-01,Options contracts (M),78.2,4
+2022-10-01,Options contracts (M),78.7,4
+2022-11-01,Options contracts (M),81.8,4
+2022-12-01,Options contracts (M),75.3,4
+2023-01-01,Options contracts (M),82.9,4
+2023-02-01,Options contracts (M),89.4,4
+2023-03-01,Options contracts (M),100.1,4
+2023-04-01,Options contracts (M),75.3,4
+2023-05-01,Options contracts (M),97.5,4
+2023-06-01,Options contracts (M),110.5,4
+2023-07-01,Options contracts (M),106.1,4
+2023-08-01,Options contracts (M),107.3,4
+2023-09-01,Options contracts (M),87.3,4
+2023-10-01,Options contracts (M),96.6,3
+2023-11-01,Options contracts (M),95.3,3
+2023-12-01,Options contracts (M),104.5,3
+2024-01-01,Options contracts (M),106.2,3
+2024-02-01,Options contracts (M),119.1,3
+2024-03-01,Options contracts (M),118.2,3
+2024-04-01,Options contracts (M),126.6,3
+2024-05-01,Options contracts (M),131.9,3
+2024-06-01,Options contracts (M),131.1,3
+2024-07-01,Options contracts (M),160.5,3
+2024-08-01,Options contracts (M),146.9,3
+2024-09-01,Options contracts (M),136.1,3
+2024-10-01,Options contracts (M),158.0,2
+2024-11-01,Options contracts (M),155.5,2
+2024-12-01,Options contracts (M),163.7,2
+2025-01-01,Options contracts (M),166.6,2
+2025-02-01,Options contracts (M),165.6,2
+2025-03-01,Options contracts (M),167.9,2
+2025-04-01,Options contracts (M),167.5,2
+2025-05-01,Options contracts (M),179.8,2
+2025-06-01,Options contracts (M),168.1,2
+2025-07-01,Options contracts (M),195.8,2
+2025-08-01,Options contracts (M),195.5,2
+2025-09-01,Options contracts (M),218.8,2
+2025-10-01,Options contracts (M),266.7,1
+2025-11-01,Options contracts (M),193.2,1
+2025-12-01,Options contracts (M),199.4,1
+2026-01-01,Options contracts (M),200.0,1
+2026-02-01,Options contracts (M),180.3,1
+2026-03-01,Options contracts (M),205.9,1
+2026-04-01,Options contracts (M),224.8,1
+2026-05-01,Options contracts (M),231.1,1
+2026-06-01,Options contracts (M),318.0,1
+2026-07-01,Options contracts (M),324.2,1
+2026-08-01,Options contracts (M),292.5,1
+2026-09-01,Options contracts (M),287.9,1
+2026-10-01,Options contracts (M),288.6,1
+2026-11-01,Options contracts (M),271.2,1
+2022-01-01,Platform assets ($B),86.8,4
+2022-02-01,Platform assets ($B),86.9,4
+2022-03-01,Platform assets ($B),93.1,4
+2022-04-01,Platform assets ($B),78.5,4
+2022-05-01,Platform assets ($B),73.9,4
+2022-06-01,Platform assets ($B),64.2,4
+2022-07-01,Platform assets ($B),74.6,4
+2022-08-01,Platform assets ($B),71.0,4
+2022-09-01,Platform assets ($B),64.6,4
+2022-10-01,Platform assets ($B),70.2,4
+2022-11-01,Platform assets ($B),70.2,4
+2022-12-01,Platform assets ($B),62.2,4
+2023-01-01,Platform assets ($B),74.7,4
+2023-02-01,Platform assets ($B),74.7,4
+2023-03-01,Platform assets ($B),78.4,4
+2023-04-01,Platform assets ($B),77.4,4
+2023-05-01,Platform assets ($B),81.8,4
+2023-06-01,Platform assets ($B),88.8,4
+2023-07-01,Platform assets ($B),94.5,4
+2023-08-01,Platform assets ($B),89.7,4
+2023-09-01,Platform assets ($B),86.5,4
+2023-10-01,Platform assets ($B),84.6,3
+2023-11-01,Platform assets ($B),94.4,3
+2023-12-01,Platform assets ($B),102.6,3
+2024-01-01,Platform assets ($B),102.4,3
+2024-02-01,Platform assets ($B),118.7,3
+2024-03-01,Platform assets ($B),129.6,3
+2024-04-01,Platform assets ($B),123.3,3
+2024-05-01,Platform assets ($B),135.0,3
+2024-06-01,Platform assets ($B),139.7,3
+2024-07-01,Platform assets ($B),144.5,3
+2024-08-01,Platform assets ($B),143.6,3
+2024-09-01,Platform assets ($B),152.2,3
+2024-10-01,Platform assets ($B),159.7,2
+2024-11-01,Platform assets ($B),194.6,2
+2024-12-01,Platform assets ($B),192.9,2
+2025-01-01,Platform assets ($B),203.7,2
+2025-02-01,Platform assets ($B),187.4,2
+2025-03-01,Platform assets ($B),220.6,2
+2025-04-01,Platform assets ($B),232.3,2
+2025-05-01,Platform assets ($B),255.3,2
+2025-06-01,Platform assets ($B),278.6,2
+2025-07-01,Platform assets ($B),298.0,2
+2025-08-01,Platform assets ($B),303.9,2
+2025-09-01,Platform assets ($B),332.7,2
+2025-10-01,Platform assets ($B),342.6,1
+2025-11-01,Platform assets ($B),324.5,1
+2025-12-01,Platform assets ($B),322.1,1
+2026-01-01,Platform assets ($B),324.4,1
+2026-02-01,Platform assets ($B),314.2,1
+2026-03-01,Platform assets ($B),307.3,1
+2026-04-01,Platform assets ($B),345.4,1
+2026-05-01,Platform assets ($B),377.0,1
+2026-06-01,Platform assets ($B),368.7,1
+2026-07-01,Platform assets ($B),355.0,1
+2026-08-01,Platform assets ($B),383.7,1
+2026-09-01,Platform assets ($B),395.9,1
+2026-10-01,Platform assets ($B),383.2,1
+2026-11-01,Platform assets ($B),362.9,1
+2025-10-01,Schwab margin balances ($B),105.6,43
+2025-11-01,Schwab margin balances ($B),110.1,43
+2025-12-01,Schwab margin balances ($B),112.3,43
+2026-01-01,Schwab margin balances ($B),116.3,43
+2026-02-01,Schwab margin balances ($B),120.6,43
+2026-03-01,Schwab margin balances ($B),126.7,43
+2026-04-01,Schwab margin balances ($B),136.0,43
+2026-05-01,Schwab margin balances ($B),154.6,43
+2026-06-01,Schwab margin balances ($B),165.1,43
+2026-07-01,Schwab margin balances ($B),169.9,43
+2026-08-01,Schwab margin balances ($B),177.6,43
+2026-09-01,Schwab margin balances ($B),187.9,43
+2026-10-01,Schwab margin balances ($B),196.7,43
+2026-11-01,Schwab margin balances ($B),179.3,43
+2023-01-01,"Share lending, net line ($M)",7.0,4
+2023-02-01,"Share lending, net line ($M)",10.0,4
+2023-03-01,"Share lending, net line ($M)",9.0,4
+2023-04-01,"Share lending, net line ($M)",11.0,4
+2023-05-01,"Share lending, net line ($M)",9.0,4
+2023-06-01,"Share lending, net line ($M)",7.0,4
+2023-07-01,"Share lending, net line ($M)",8.0,4
+2023-08-01,"Share lending, net line ($M)",7.0,4
+2023-09-01,"Share lending, net line ($M)",1.0,4
+2023-10-01,"Share lending, net line ($M)",2.0,3
+2023-11-01,"Share lending, net line ($M)",3.0,3
+2023-12-01,"Share lending, net line ($M)",3.0,3
+2024-01-01,"Share lending, net line ($M)",3.0,3
+2024-02-01,"Share lending, net line ($M)",5.0,3
+2024-03-01,"Share lending, net line ($M)",7.0,3
+2024-04-01,"Share lending, net line ($M)",11.0,3
+2024-05-01,"Share lending, net line ($M)",13.0,3
+2024-06-01,"Share lending, net line ($M)",10.0,3
+2024-07-01,"Share lending, net line ($M)",9.0,3
+2024-08-01,"Share lending, net line ($M)",6.0,3
+2024-09-01,"Share lending, net line ($M)",4.0,3
+2024-10-01,"Share lending, net line ($M)",6.0,2
+2024-11-01,"Share lending, net line ($M)",8.0,2
+2024-12-01,"Share lending, net line ($M)",12.0,2
+2025-01-01,"Share lending, net line ($M)",10.0,2
+2025-02-01,"Share lending, net line ($M)",6.0,2
+2025-03-01,"Share lending, net line ($M)",7.0,2
+2025-04-01,"Share lending, net line ($M)",9.0,2
+2025-05-01,"Share lending, net line ($M)",13.0,2
+2025-06-01,"Share lending, net line ($M)",32.0,2
+2025-07-01,"Share lending, net line ($M)",37.0,2
+2025-08-01,"Share lending, net line ($M)",24.0,2
+2025-09-01,"Share lending, net line ($M)",26.0,2
+2025-10-01,"Share lending, net line ($M)",24.0,1
+2025-11-01,"Share lending, net line ($M)",0.0,1
+2025-12-01,"Share lending, net line ($M)",2.0,1
+2026-01-01,"Share lending, net line ($M)",4.0,1
+2026-02-01,"Share lending, net line ($M)",-1.0,1
+2026-03-01,"Share lending, net line ($M)",1.0,1
+2026-04-01,"Share lending, net line ($M)",3.0,1
+2026-05-01,"Share lending, net line ($M)",5.0,1
+2026-06-01,"Share lending, net line ($M)",2.0,1
+2026-07-01,"Share lending, net line ($M)",1.0,1
+2026-08-01,"Share lending, net line ($M)",-8.0,1
+2026-09-01,"Share lending, net line ($M)",-12.0,1
+2026-10-01,"Share lending, net line ($M)",-12.0,1
+2026-11-01,"Share lending, net line ($M)",-21.0,1
+2022-05-01,"Share lending, total ($M)",7.0,4
+2022-06-01,"Share lending, total ($M)",11.0,4
+2022-07-01,"Share lending, total ($M)",13.0,4
+2022-08-01,"Share lending, total ($M)",14.0,4
+2022-09-01,"Share lending, total ($M)",9.0,4
+2022-10-01,"Share lending, total ($M)",7.0,4
+2022-11-01,"Share lending, total ($M)",8.0,4
+2022-12-01,"Share lending, total ($M)",10.0,4
+2023-01-01,"Share lending, total ($M)",13.0,4
+2023-02-01,"Share lending, total ($M)",17.0,4
+2023-03-01,"Share lending, total ($M)",15.0,4
+2023-04-01,"Share lending, total ($M)",18.0,4
+2023-05-01,"Share lending, total ($M)",15.0,4
+2023-06-01,"Share lending, total ($M)",15.0,4
+2023-07-01,"Share lending, total ($M)",17.0,4
+2023-08-01,"Share lending, total ($M)",17.0,4
+2023-09-01,"Share lending, total ($M)",10.0,4
+2023-10-01,"Share lending, total ($M)",11.0,3
+2023-11-01,"Share lending, total ($M)",11.0,3
+2023-12-01,"Share lending, total ($M)",12.0,3
+2024-01-01,"Share lending, total ($M)",12.0,3
+2024-02-01,"Share lending, total ($M)",13.0,3
+2024-03-01,"Share lending, total ($M)",17.0,3
+2024-04-01,"Share lending, total ($M)",21.0,3
+2024-05-01,"Share lending, total ($M)",23.0,3
+2024-06-01,"Share lending, total ($M)",21.0,3
+2024-07-01,"Share lending, total ($M)",21.0,3
+2024-08-01,"Share lending, total ($M)",20.0,3
+2024-09-01,"Share lending, total ($M)",18.0,3
+2024-10-01,"Share lending, total ($M)",19.0,2
+2024-11-01,"Share lending, total ($M)",23.0,2
+2024-12-01,"Share lending, total ($M)",28.0,2
+2025-01-01,"Share lending, total ($M)",25.0,2
+2025-02-01,"Share lending, total ($M)",22.0,2
+2025-03-01,"Share lending, total ($M)",24.0,2
+2025-04-01,"Share lending, total ($M)",25.0,2
+2025-05-01,"Share lending, total ($M)",33.0,2
+2025-06-01,"Share lending, total ($M)",54.0,2
+2025-07-01,"Share lending, total ($M)",61.0,2
+2025-08-01,"Share lending, total ($M)",53.0,2
+2025-09-01,"Share lending, total ($M)",59.0,2
+2025-10-01,"Share lending, total ($M)",60.0,1
+2025-11-01,"Share lending, total ($M)",34.0,1
+2025-12-01,"Share lending, total ($M)",38.0,1
+2026-01-01,"Share lending, total ($M)",34.0,1
+2026-02-01,"Share lending, total ($M)",25.0,1
+2026-03-01,"Share lending, total ($M)",33.0,1
+2026-04-01,"Share lending, total ($M)",32.0,1
+2026-05-01,"Share lending, total ($M)",36.0,1
+2026-06-01,"Share lending, total ($M)",41.0,1
+2026-07-01,"Share lending, total ($M)",40.0,1
+2026-08-01,"Share lending, total ($M)",36.0,1
+2026-09-01,"Share lending, total ($M)",32.0,1
+2026-10-01,"Share lending, total ($M)",34.0,1
+2026-11-01,"Share lending, total ($M)",21.0,1
+2021-01-01,Trading days,19.0,4
+2021-02-01,Trading days,19.0,4
+2021-03-01,Trading days,23.0,4
+2021-04-01,Trading days,21.0,4
+2021-05-01,Trading days,20.0,4
+2021-06-01,Trading days,22.0,4
+2021-07-01,Trading days,21.0,4
+2021-08-01,Trading days,22.0,4
+2021-09-01,Trading days,21.0,4
+2021-10-01,Trading days,21.0,4
+2021-11-01,Trading days,21.0,4
+2021-12-01,Trading days,22.0,4
+2022-01-01,Trading days,20.0,4
+2022-02-01,Trading days,19.0,4
+2022-03-01,Trading days,23.0,4
+2022-04-01,Trading days,20.0,4
+2022-05-01,Trading days,21.0,4
+2022-06-01,Trading days,21.0,4
+2022-07-01,Trading days,20.0,4
+2022-08-01,Trading days,23.0,4
+2022-09-01,Trading days,21.0,4
+2022-10-01,Trading days,21.0,4
+2022-11-01,Trading days,21.0,4
+2022-12-01,Trading days,21.0,4
+2023-01-01,Trading days,20.0,4
+2023-02-01,Trading days,19.0,4
+2023-03-01,Trading days,23.0,4
+2023-04-01,Trading days,19.0,4
+2023-05-01,Trading days,22.0,4
+2023-06-01,Trading days,21.0,4
+2023-07-01,Trading days,19.5,4
+2023-08-01,Trading days,23.0,4
+2023-09-01,Trading days,20.0,4
+2023-10-01,Trading days,22.0,3
+2023-11-01,Trading days,20.5,3
+2023-12-01,Trading days,20.0,3
+2024-01-01,Trading days,21.0,3
+2024-02-01,Trading days,20.0,3
+2024-03-01,Trading days,20.0,3
+2024-04-01,Trading days,22.0,3
+2024-05-01,Trading days,22.0,3
+2024-06-01,Trading days,19.0,3
+2024-07-01,Trading days,21.5,3
+2024-08-01,Trading days,22.0,3
+2024-09-01,Trading days,20.0,3
+2024-10-01,Trading days,23.0,2
+2024-11-01,Trading days,19.5,2
+2024-12-01,Trading days,20.5,2
+2025-01-01,Trading days,20.0,2
+2025-02-01,Trading days,19.0,2
+2025-03-01,Trading days,21.0,2
+2025-04-01,Trading days,21.0,2
+2025-05-01,Trading days,21.0,2
+2025-06-01,Trading days,20.0,2
+2025-07-01,Trading days,21.5,2
+2025-08-01,Trading days,21.0,2
+2025-09-01,Trading days,21.0,2
+2025-10-01,Trading days,23.0,1
+2025-11-01,Trading days,18.5,1
+2025-12-01,Trading days,21.5,1
+2026-01-01,Trading days,20.0,1
+2026-02-01,Trading days,19.0,1
+2026-03-01,Trading days,22.0,1
+2026-04-01,Trading days,21.0,1
+2026-05-01,Trading days,20.0,1
+2026-06-01,Trading days,21.0,1
+2026-07-01,Trading days,22.0,1
+2026-08-01,Trading days,21.0,1
+2026-09-01,Trading days,21.0,1
+2026-10-01,Trading days,22.0,1
+2026-11-01,Trading days,19.5,1
+2021-01-01,"US margin debt, FINRA ($B)",798.605,40
+2021-02-01,"US margin debt, FINRA ($B)",813.68,40
+2021-03-01,"US margin debt, FINRA ($B)",822.551,40
+2021-04-01,"US margin debt, FINRA ($B)",847.186,40
+2021-05-01,"US margin debt, FINRA ($B)",861.626,40
+2021-06-01,"US margin debt, FINRA ($B)",882.103,40
+2021-07-01,"US margin debt, FINRA ($B)",844.324,40
+2021-08-01,"US margin debt, FINRA ($B)",911.545,40
+2021-09-01,"US margin debt, FINRA ($B)",903.117,40
+2021-10-01,"US margin debt, FINRA ($B)",935.862,40
+2021-11-01,"US margin debt, FINRA ($B)",918.598,40
+2021-12-01,"US margin debt, FINRA ($B)",910.021,40
+2022-01-01,"US margin debt, FINRA ($B)",829.637,40
+2022-02-01,"US margin debt, FINRA ($B)",835.255,40
+2022-03-01,"US margin debt, FINRA ($B)",799.66,40
+2022-04-01,"US margin debt, FINRA ($B)",772.94,40
+2022-05-01,"US margin debt, FINRA ($B)",752.944,40
+2022-06-01,"US margin debt, FINRA ($B)",683.445,40
+2022-07-01,"US margin debt, FINRA ($B)",696.781,40
+2022-08-01,"US margin debt, FINRA ($B)",687.787,40
+2022-09-01,"US margin debt, FINRA ($B)",664.009,40
+2022-10-01,"US margin debt, FINRA ($B)",649.618,40
+2022-11-01,"US margin debt, FINRA ($B)",643.783,40
+2022-12-01,"US margin debt, FINRA ($B)",606.659,40
+2023-01-01,"US margin debt, FINRA ($B)",641.228,40
+2023-02-01,"US margin debt, FINRA ($B)",624.379,40
+2023-03-01,"US margin debt, FINRA ($B)",645.429,40
+2023-04-01,"US margin debt, FINRA ($B)",631.949,40
+2023-05-01,"US margin debt, FINRA ($B)",644.17,40
+2023-06-01,"US margin debt, FINRA ($B)",681.228,40
+2023-07-01,"US margin debt, FINRA ($B)",709.834,40
+2023-08-01,"US margin debt, FINRA ($B)",689.185,40
+2023-09-01,"US margin debt, FINRA ($B)",680.846,40
+2023-10-01,"US margin debt, FINRA ($B)",635.276,40
+2023-11-01,"US margin debt, FINRA ($B)",660.887,40
+2023-12-01,"US margin debt, FINRA ($B)",700.774,40
+2024-01-01,"US margin debt, FINRA ($B)",701.975,40
+2024-02-01,"US margin debt, FINRA ($B)",742.963,40
+2024-03-01,"US margin debt, FINRA ($B)",784.136,40
+2024-04-01,"US margin debt, FINRA ($B)",775.464,40
+2024-05-01,"US margin debt, FINRA ($B)",809.431,40
+2024-06-01,"US margin debt, FINRA ($B)",809.322,40
+2024-07-01,"US margin debt, FINRA ($B)",810.835,40
+2024-08-01,"US margin debt, FINRA ($B)",797.162,40
+2024-09-01,"US margin debt, FINRA ($B)",813.211,40
+2024-10-01,"US margin debt, FINRA ($B)",815.369,40
+2024-11-01,"US margin debt, FINRA ($B)",890.852,40
+2024-12-01,"US margin debt, FINRA ($B)",899.168,40
+2025-01-01,"US margin debt, FINRA ($B)",937.253,40
+2025-02-01,"US margin debt, FINRA ($B)",918.144,40
+2025-03-01,"US margin debt, FINRA ($B)",880.316,40
+2025-04-01,"US margin debt, FINRA ($B)",850.558,40
+2025-05-01,"US margin debt, FINRA ($B)",920.96,40
+2025-06-01,"US margin debt, FINRA ($B)",1007.961,40
+2025-07-01,"US margin debt, FINRA ($B)",1022.548,40
+2025-08-01,"US margin debt, FINRA ($B)",1059.723,40
+2025-09-01,"US margin debt, FINRA ($B)",1126.494,40
+2025-10-01,"US margin debt, FINRA ($B)",1183.654,40
+2025-11-01,"US margin debt, FINRA ($B)",1214.321,40
+2025-12-01,"US margin debt, FINRA ($B)",1225.597,40
+2026-01-01,"US margin debt, FINRA ($B)",1279.042,40
+2026-02-01,"US margin debt, FINRA ($B)",1253.192,40
+2026-03-01,"US margin debt, FINRA ($B)",1220.922,40
+2026-04-01,"US margin debt, FINRA ($B)",1304.281,40
+2026-05-01,"US margin debt, FINRA ($B)",1415.557,40
+2026-06-01,"US margin debt, FINRA ($B)",1502.072,40
+2026-07-01,"US margin debt, FINRA ($B)",1417.225,40
+2026-08-01,"US margin debt, FINRA ($B)",1453.832,40
+2026-09-01,"US margin debt, FINRA ($B)",1480.054,40
+2026-10-01,"US margin debt, FINRA ($B)",1448.36,40
+2026-11-01,"US margin debt, FINRA ($B)",1360.714,40
+2023-01-01,"US options volume, OCC (M)",919.299,41
+2023-02-01,"US options volume, OCC (M)",883.235,41
+2023-03-01,"US options volume, OCC (M)",1052.985,41
+2023-04-01,"US options volume, OCC (M)",760.809,41
+2023-05-01,"US options volume, OCC (M)",944.534,41
+2023-06-01,"US options volume, OCC (M)",958.405,41
+2023-07-01,"US options volume, OCC (M)",873.638,41
+2023-08-01,"US options volume, OCC (M)",1018.182,41
+2023-09-01,"US options volume, OCC (M)",843.042,41
+2023-10-01,"US options volume, OCC (M)",981.918,41
+2023-11-01,"US options volume, OCC (M)",903.715,41
+2023-12-01,"US options volume, OCC (M)",912.19,41
+2024-01-01,"US options volume, OCC (M)",979.539,41
+2024-02-01,"US options volume, OCC (M)",971.593,41
+2024-03-01,"US options volume, OCC (M)",943.459,41
+2024-04-01,"US options volume, OCC (M)",1020.437,41
+2024-05-01,"US options volume, OCC (M)",972.679,41
+2024-06-01,"US options volume, OCC (M)",913.018,41
+2024-07-01,"US options volume, OCC (M)",1095.812,41
+2024-08-01,"US options volume, OCC (M)",1060.36,41
+2024-09-01,"US options volume, OCC (M)",962.71,41
+2024-10-01,"US options volume, OCC (M)",1112.12,41
+2024-11-01,"US options volume, OCC (M)",1094.863,41
+2024-12-01,"US options volume, OCC (M)",1097.639,41
+2025-01-01,"US options volume, OCC (M)",1154.754,41
+2025-02-01,"US options volume, OCC (M)",1122.944,41
+2025-03-01,"US options volume, OCC (M)",1228.928,41
+2025-04-01,"US options volume, OCC (M)",1270.085,41
+2025-05-01,"US options volume, OCC (M)",1170.736,41
+2025-06-01,"US options volume, OCC (M)",1105.752,41
+2025-07-01,"US options volume, OCC (M)",1233.558,41
+2025-08-01,"US options volume, OCC (M)",1257.808,41
+2025-09-01,"US options volume, OCC (M)",1399.716,41
+2025-10-01,"US options volume, OCC (M)",1674.692,41
+2025-11-01,"US options volume, OCC (M)",1293.688,41
+2025-12-01,"US options volume, OCC (M)",1294.504,41
+2026-01-01,"US options volume, OCC (M)",1372.351,41
+2026-02-01,"US options volume, OCC (M)",1317.513,41
+2026-03-01,"US options volume, OCC (M)",1512.661,41
+2026-04-01,"US options volume, OCC (M)",1446.072,41
+2026-05-01,"US options volume, OCC (M)",1466.375,41
+2026-06-01,"US options volume, OCC (M)",1603.492,41
+2026-07-01,"US options volume, OCC (M)",1550.557,41
+2026-08-01,"US options volume, OCC (M)",1440.595,41
+2026-09-01,"US options volume, OCC (M)",1486.062,41
+2026-10-01,"US options volume, OCC (M)",1619.685,41
+2026-11-01,"US options volume, OCC (M)",1563.016,41

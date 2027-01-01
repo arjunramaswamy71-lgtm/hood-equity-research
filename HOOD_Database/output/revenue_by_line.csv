@@ -1,0 +1,91 @@
+quarter,sort,line,line_sort,usd_m
+1Q23,231,Options,1,133.0
+1Q23,231,Equities,2,27.0
+1Q23,231,Crypto,3,38.0
+1Q23,231,Event contracts and other trading,4,9.0
+1Q23,231,Net interest,5,208.0
+1Q23,231,Gold and other,6,26.0
+2Q23,232,Options,1,127.0
+2Q23,232,Equities,2,25.0
+2Q23,232,Crypto,3,31.0
+2Q23,232,Event contracts and other trading,4,10.0
+2Q23,232,Net interest,5,234.0
+2Q23,232,Gold and other,6,59.0
+3Q23,233,Options,1,124.0
+3Q23,233,Equities,2,27.0
+3Q23,233,Crypto,3,23.0
+3Q23,233,Event contracts and other trading,4,11.0
+3Q23,233,Net interest,5,251.0
+3Q23,233,Gold and other,6,31.0
+4Q23,234,Options,1,121.0
+4Q23,234,Equities,2,25.0
+4Q23,234,Crypto,3,43.0
+4Q23,234,Event contracts and other trading,4,11.0
+4Q23,234,Net interest,5,236.0
+4Q23,234,Gold and other,6,35.0
+1Q24,241,Options,1,154.0
+1Q24,241,Equities,2,39.0
+1Q24,241,Crypto,3,126.0
+1Q24,241,Event contracts and other trading,4,10.0
+1Q24,241,Net interest,5,254.0
+1Q24,241,Gold and other,6,35.0
+2Q24,242,Options,1,182.0
+2Q24,242,Equities,2,40.0
+2Q24,242,Crypto,3,81.0
+2Q24,242,Event contracts and other trading,4,24.0
+2Q24,242,Net interest,5,285.0
+2Q24,242,Gold and other,6,70.0
+3Q24,243,Options,1,202.0
+3Q24,243,Equities,2,37.0
+3Q24,243,Crypto,3,61.0
+3Q24,243,Event contracts and other trading,4,19.0
+3Q24,243,Net interest,5,274.0
+3Q24,243,Gold and other,6,44.0
+4Q24,244,Options,1,222.0
+4Q24,244,Equities,2,61.0
+4Q24,244,Crypto,3,358.0
+4Q24,244,Event contracts and other trading,4,31.0
+4Q24,244,Net interest,5,296.0
+4Q24,244,Gold and other,6,46.0
+1Q25,251,Options,1,240.0
+1Q25,251,Equities,2,56.0
+1Q25,251,Crypto,3,252.0
+1Q25,251,Event contracts and other trading,4,35.0
+1Q25,251,Net interest,5,290.0
+1Q25,251,Gold and other,6,54.0
+2Q25,252,Options,1,265.0
+2Q25,252,Equities,2,66.0
+2Q25,252,Crypto,3,160.0
+2Q25,252,Event contracts and other trading,4,48.0
+2Q25,252,Net interest,5,357.0
+2Q25,252,Gold and other,6,93.0
+3Q25,253,Options,1,304.0
+3Q25,253,Equities,2,86.0
+3Q25,253,Crypto,3,268.0
+3Q25,253,Event contracts and other trading,4,72.0
+3Q25,253,Net interest,5,456.0
+3Q25,253,Gold and other,6,88.0
+4Q25,254,Options,1,314.0
+4Q25,254,Equities,2,94.0
+4Q25,254,Crypto,3,221.0
+4Q25,254,Event contracts and other trading,4,147.0
+4Q25,254,Net interest,5,411.0
+4Q25,254,Gold and other,6,96.0
+1Q26,261,Options,1,260.0
+1Q26,261,Equities,2,82.0
+1Q26,261,Crypto,3,134.0
+1Q26,261,Event contracts and other trading,4,147.0
+1Q26,261,Net interest,5,359.0
+1Q26,261,Gold and other,6,85.0
+2Q26,262,Options,1,342.0
+2Q26,262,Equities,2,129.0
+2Q26,262,Crypto,3,100.0
+2Q26,262,Event contracts and other trading,4,205.0
+2Q26,262,Net interest,5,389.0
+2Q26,262,Gold and other,6,143.0
+3Q26,263,Options,1,399.0
+3Q26,263,Equities,2,121.0
+3Q26,263,Crypto,3,120.0
+3Q26,263,Event contracts and other trading,4,227.0
+3Q26,263,Net interest,5,415.0
+3Q26,263,Gold and other,6,142.0
