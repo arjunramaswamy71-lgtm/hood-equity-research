@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "windows": {
+    "options": { "env": { "PATH": "${env:LOCALAPPDATA}\\Programs\\Python\\Python312;${env:PATH}" } }
+  },
+  "presentation": { "panel": "shared", "clear": false, "showReuseMessage": false },
+  "tasks": [
+    { "label": "1 Load the data", "type": "process", "command": "python", "args": ["load.py"], "problemMatcher": [] },
+    { "label": "2 Run the estimate and the test", "type": "process", "command": "python", "args": ["estimate.py"], "problemMatcher": [] },
+    { "label": "3 Update the Power BI files", "type": "process", "command": "python", "args": ["export.py"], "problemMatcher": [] },
+    {
+      "label": "Run everything",
+      "dependsOn": ["1 Load the data", "2 Run the estimate and the test", "3 Update the Power BI files"],
+      "dependsOrder": "sequence",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    { "label": "Answer a question", "type": "process", "command": "python", "args": ["ask.py", "${input:question}"], "problemMatcher": [] }
+  ],
+  "inputs": [
+    { "id": "question", "type": "promptString", "description": "Question number from queries.sql (1 to 11), or all", "default": "3" }
+  ]
+}
