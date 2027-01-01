@@ -37,7 +37,7 @@ period,line,usd_m,source_id
 3Q22,event_contracts,0,26
 3Q22,other_transaction,2,26
 3Q22,margin_interest,48,26
-3Q22,corporate_cash_interest,29,26
+3Q22,corporate_cash_interest,29,22
 3Q22,segregated_cash_interest,20,26
 3Q22,cash_sweep,8,26
 3Q22,share_lending_net,29,26
@@ -61,7 +61,7 @@ FY22,credit_card_net,0,25
 FY22,credit_facility_cost,-24,25
 FY22,other_interest,0,25
 FY22,other_revenue,120,25
-FY22,proxy_revenue,44,25
+FY22,proxy_revenue,44,17
 FY22,operating_expenses,2369,25
 FY22,total_revenue,1358,25
 1Q23,options,133,24
@@ -78,7 +78,7 @@ FY22,total_revenue,1358,25
 1Q23,credit_facility_cost,-6,24
 1Q23,other_interest,0,24
 1Q23,other_revenue,26,24
-1Q23,proxy_revenue,7,24
+1Q23,proxy_revenue,7,19
 1Q23,operating_expenses,950,24
 1Q23,total_revenue,441,24
 2Q23,options,127,23
@@ -95,7 +95,7 @@ FY22,total_revenue,1358,25
 2Q23,credit_facility_cost,-5,23
 2Q23,other_interest,0,23
 2Q23,other_revenue,59,23
-2Q23,proxy_revenue,38,23
+2Q23,proxy_revenue,38,19
 2Q23,operating_expenses,466,23
 2Q23,total_revenue,486,23
 3Q23,options,124,22
@@ -112,7 +112,7 @@ FY22,total_revenue,1358,25
 3Q23,credit_facility_cost,-6,22
 3Q23,other_interest,0,22
 3Q23,other_revenue,31,22
-3Q23,proxy_revenue,8,22
+3Q23,proxy_revenue,8,18
 3Q23,operating_expenses,540,22
 3Q23,total_revenue,467,22
 FY23,options,505,21
@@ -129,7 +129,7 @@ FY23,credit_card_net,9,21
 FY23,credit_facility_cost,-23,21
 FY23,other_interest,0,21
 FY23,other_revenue,151,21
-FY23,proxy_revenue,61,21
+FY23,proxy_revenue,61,17
 FY23,operating_expenses,2401,21
 FY23,total_revenue,1865,21
 1Q24,options,154,20
@@ -146,7 +146,7 @@ FY23,total_revenue,1865,21
 1Q24,credit_facility_cost,-6,20
 1Q24,other_interest,0,20
 1Q24,other_revenue,35,20
-1Q24,proxy_revenue,7,20
+1Q24,proxy_revenue,7,16
 1Q24,operating_expenses,460,20
 1Q24,total_revenue,618,20
 2Q24,options,182,19
@@ -203,8 +203,8 @@ FY24,total_revenue,2951,17
 1Q25,options,240,16
 1Q25,crypto,252,16
 1Q25,equities,56,16
-1Q25,event_contracts,3,16
-1Q25,other_transaction,32,16
+1Q25,event_contracts,3,10
+1Q25,other_transaction,32,10
 1Q25,margin_interest,110,16
 1Q25,corporate_cash_interest,49,16
 1Q25,segregated_cash_interest,56,16
@@ -220,8 +220,8 @@ FY24,total_revenue,2951,17
 2Q25,options,265,15
 2Q25,crypto,160,15
 2Q25,equities,66,15
-2Q25,event_contracts,10,15
-2Q25,other_transaction,38,15
+2Q25,event_contracts,10,11
+2Q25,other_transaction,38,11
 2Q25,margin_interest,114,15
 2Q25,corporate_cash_interest,46,15
 2Q25,segregated_cash_interest,77,15
@@ -237,8 +237,8 @@ FY24,total_revenue,2951,17
 3Q25,options,304,14
 3Q25,crypto,268,14
 3Q25,equities,86,14
-3Q25,event_contracts,27,14
-3Q25,other_transaction,45,14
+3Q25,event_contracts,27,12
+3Q25,other_transaction,45,12
 3Q25,margin_interest,153,14
 3Q25,corporate_cash_interest,39,14
 3Q25,segregated_cash_interest,103,14
