@@ -142,6 +142,12 @@ if __name__ == "__main__":
         miss = [r[i] / r[1] - 1 for r in rows]
         print(f"{name}: average miss {statistics.mean(map(abs, miss)):.1%}, bias {statistics.mean(miss):+.1%}, worst {max(map(abs, miss)):.1%}")
 
+    # Two more questions: does it pick the right side of the analysts, and does averaging the two help?
+    right = [(m > a) == (r > a) for _, r, m, a in rows]
+    both = statistics.mean(abs((m + a) / 2 / r - 1) for _, r, m, a in rows)
+    print(f"right side of the analysts: {sum(right)} of {len(rows)}")
+    print(f"average of the two: average miss {both:.1%}")
+
     now = estimate("4Q26", december())
     print("\n4Q26 estimate")
     for line, value in now.items():

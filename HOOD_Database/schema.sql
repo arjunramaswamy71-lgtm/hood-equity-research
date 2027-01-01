@@ -34,6 +34,10 @@ CREATE TABLE analyst_estimates (
 
 CREATE TABLE hood_price_weekly (week_ending TEXT PRIMARY KEY, close REAL, source_id INTEGER REFERENCES sources);
 
+-- Robinhood reports after the market closes, so close_before is the same day and close_after is the next trading day
+CREATE TABLE results_days (
+  report_date TEXT, quarter TEXT PRIMARY KEY, close_before REAL, close_after REAL, source_id INTEGER REFERENCES sources);
+
 -- Filled by estimate.py
 CREATE TABLE track_record (quarter TEXT PRIMARY KEY, actual_m REAL, my_estimate_m REAL, analyst_estimate_m REAL);
 
@@ -65,3 +69,9 @@ CREATE VIEW margin_share AS
   SELECT h.month, h.value AS robinhood_bn, m.value AS market_bn, 100.0 * h.value / m.value AS share_pct
   FROM hood_monthly h JOIN market_monthly m ON m.month = h.month
   WHERE h.metric = 'margin_book_bn' AND m.metric = 'us_margin_debt_bn';
+
+-- Revenue against the analyst average, and what the stock did the next day
+CREATE VIEW results_reaction AS
+  SELECT a.report_date, a.quarter, 100.0 * (a.revenue_actual_m / a.revenue_estimate_m - 1) AS revenue_surprise_pct,
+         100.0 * (d.close_after / d.close_before - 1) AS next_day_pct
+  FROM analyst_estimates a JOIN results_days d USING (quarter);

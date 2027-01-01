@@ -7,7 +7,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 DB = HERE / "hood.db"
 TABLES = ["sources", "hood_monthly", "hood_december_partial", "hood_filings", "peer_filings", "market_monthly",
-          "fed_target", "rate_sensitivity", "analyst_estimates", "hood_price_weekly"]
+          "fed_target", "rate_sensitivity", "analyst_estimates", "hood_price_weekly", "results_days"]
 
 
 def load():
@@ -44,6 +44,8 @@ def check(con):
         "no month is missing": """
             SELECT metric, COUNT(*) FROM hood_monthly WHERE metric IN ('option_contracts_m', 'margin_book_bn')
             GROUP BY metric HAVING COUNT(*) <> 71""",
+        "every report has the prices around it": """
+            SELECT a.quarter FROM analyst_estimates a LEFT JOIN results_days d USING (quarter, report_date) WHERE d.close_after IS NULL""",
         "every number has a source": " UNION ALL ".join(
             f"SELECT '{t}', rowid FROM {t} WHERE source_id IS NULL" for t in TABLES[1:]),
     }

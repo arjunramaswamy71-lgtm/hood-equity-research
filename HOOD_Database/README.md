@@ -8,10 +8,16 @@ Robinhood publishes trading volumes and customer balances every month. That is e
 |---|---|---|
 | Average miss, 14 quarters | 4.7% | 4.8% |
 | Average miss with sign | +0.7% | -2.5% |
-| Worst quarter | 10.3% (1Q26) | 11.2% (1Q24) |
+| Worst quarter | 10.3% (4Q24) | 11.2% (1Q24) |
 | Closer to the result | 6 quarters | 7 quarters (1 tie) |
 
 About as good as the analyst average, from public data only.
+
+Three more things the data shows:
+
+- The average of the two estimates missed by 4.1%, better than either one.
+- When my estimate was at least 3.5% above the analysts, revenue beat their average all 6 times. It has been well below them only once before (4Q24), and it was wrong. 4Q26 is the second time.
+- The stock fell the day after all 5 revenue misses since 2023, by 11% on average. After 10 beats it rose 4 times.
 
 4Q26 estimate: $1,425 million. Analysts average $1,490 million.
 
@@ -21,9 +27,9 @@ About as good as the analyst average, from public data only.
 |---|---|
 | `data/` | The numbers, one csv per table. Every row has a source id |
 | `schema.sql` | Tables and views |
-| `load.py` | Builds `hood.db` and runs five checks |
+| `load.py` | Builds `hood.db` and runs six checks |
 | `estimate.py` | Estimates a quarter and tests 14 past ones |
-| `queries.sql` | Eleven questions answered in SQL |
+| `queries.sql` | Thirteen questions answered in SQL |
 | `ask.py` | Runs those questions and prints the answers |
 | `export.py` | Writes the tables in `output/` for the Power BI dashboard |
 
@@ -57,6 +63,4 @@ In VS Code, Terminal > Run Build Task does the first three in order. `python ask
 
 ## Sources
 
-32 documents: Robinhood 10-Ks, 10-Qs and monthly workbooks, FINRA, OCC, the Federal Reserve, Interactive Brokers, Schwab, Coinbase, Benzinga and Yahoo Finance. Links are in `data/sources.csv`.
-
-For study. Not investment advice.
+33 sources: Robinhood 10-Ks, 10-Qs and monthly workbooks, FINRA, OCC, the Federal Reserve, Interactive Brokers, Schwab, Coinbase, Benzinga and Yahoo Finance. Links are in `data/sources.csv`.

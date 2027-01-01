@@ -61,6 +61,10 @@ if __name__ == "__main__":
     write("track_record", ["quarter", "sort", "reported_m", "mine_m", "analysts_m", "my_miss", "analyst_miss", "closer"],
           [(q, order(q), a, round(m, 2), e, round(m / a - 1, 6), round(e / a - 1, 6), closer(a, m, e)) for q, a, m, e in sorted(record, key=lambda r: order(r[0]))])
 
+    write("results_days", ["quarter", "sort", "report_date", "revenue_surprise", "next_day_move", "result"],
+          [(q, order(q), d, round(s / 100, 6), round(n / 100, 6), "Beat" if s > 0 else "Miss") for d, q, s, n in
+           con.execute("SELECT report_date, quarter, revenue_surprise_pct, next_day_pct FROM results_reaction ORDER BY 1")])
+
     quarters = sorted((q for q in REPORTED if order(q) >= 231), key=order)
     rows = []
     for q in quarters:

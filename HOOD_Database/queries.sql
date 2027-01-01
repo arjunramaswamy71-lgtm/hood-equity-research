@@ -71,3 +71,15 @@ WHERE period LIKE '_Q26' GROUP BY period;
 -- 11. Where does a number come from?
 SELECT h.month, h.value, s.name, s.url FROM hood_monthly h JOIN sources s USING (source_id)
 WHERE h.metric = 'margin_book_bn' AND h.month = '2026-11';
+
+-- 12. Is the average of the two estimates better than either one?
+SELECT ROUND(AVG(ABS(my_estimate_m / actual_m - 1)) * 100, 1) AS my_miss_pct,
+       ROUND(AVG(ABS(analyst_estimate_m / actual_m - 1)) * 100, 1) AS analyst_miss_pct,
+       ROUND(AVG(ABS((my_estimate_m + analyst_estimate_m) / 2 / actual_m - 1)) * 100, 1) AS average_of_both_pct
+FROM track_record;
+
+-- 13. What does the stock do the day after results?
+SELECT CASE WHEN revenue_surprise_pct > 0 THEN 'revenue beat' ELSE 'revenue missed' END AS result, COUNT(*) AS reports,
+       SUM(next_day_pct > 0) AS stock_rose, SUM(next_day_pct < 0) AS stock_fell,
+       ROUND(AVG(next_day_pct), 1) AS average_move_pct
+FROM results_reaction GROUP BY result;
