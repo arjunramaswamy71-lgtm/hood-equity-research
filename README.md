@@ -4,7 +4,7 @@
 
 Robinhood publishes its trading volumes and customer balances every month. That is enough to rebuild most of a quarter before the company reports it. I did that for the fourth quarter of 2026, checked how the same method would have done on 14 past quarters, and used it in a full valuation.
 
-[Read the report (10 pages)](HOOD_Research_Report.pdf) · [One-page version](HOOD_One_Page_Pitch.pdf) · [Excel model](HOOD_Research.xlsx)
+[Read the report (11 pages)](HOOD_Research_Report.pdf) · [One-page version](HOOD_One_Page_Pitch.pdf) · [Excel model](HOOD_Research.xlsx)
 
 ![Summary page of the dashboard](images/call.png)
 
@@ -27,7 +27,11 @@ I ran the same rules on 14 past quarters, using only what Robinhood had publishe
 | Worst quarter | 10.3% | 11.2% |
 | Closer to the result | 6 quarters | 7 quarters (1 tie) |
 
-So it is about as good as the analyst average, not better. Analysts have usually been too low, by 2.5% on average, which works against my call this time.
+So it is about as good as the analyst average, not better. Three more tests say how much to trust it:
+
+- **Direction.** When my estimate was at least 3.5% above the analysts, revenue beat their average all 6 times. It has been well below them only once before, in 4Q24, and it was wrong. This quarter is the second time.
+- **Both together.** The average of my estimate and theirs missed by 4.1%, better than either one. For this quarter that is $1,457 million.
+- **The stock.** It fell the day after all 5 revenue misses since 2023, by 11% on average. After 10 beats it rose 4 times and fell 6.
 
 ![Track record](images/track-record.png)
 
@@ -38,10 +42,12 @@ So it is about as good as the analyst average, not better. Analysts have usually
 | `HOOD_Research_Report.pdf` | The full report |
 | `HOOD_One_Page_Pitch.pdf` | The short version |
 | `HOOD_Research.xlsx` | The model: five years of financials, fourth quarter estimate, forecast, comparable companies, DCF and checks |
-| `HOOD_Dashboard.pbix` | Power BI dashboard, six pages |
+| `HOOD_Dashboard.pbix` | Power BI dashboard, seven pages |
 | `HOOD_Database/` | About 1,500 numbers, each tied to its source, with the SQL and Python behind the estimate |
 
 The pieces connect. The database feeds the estimate, and the Excel model and the database feed the dashboard.
+
+![Next-day move after each report](images/results-day.png)
 
 ![Fourth quarter estimate](images/fourth-quarter.png)
 
@@ -59,7 +65,7 @@ python export.py
 python ask.py
 ```
 
-`ask.py` lists eleven questions answered in SQL. `python ask.py 3` shows whether the margin loan drop was only at Robinhood.
+`ask.py` lists thirteen questions answered in SQL. `python ask.py 3` shows whether the margin loan drop was only at Robinhood.
 
 To refresh the dashboard, open it in Power BI Desktop, go to Transform data, and set the `Folder` parameter to the folder where you saved these files. Keep the backslash at the end.
 
@@ -75,9 +81,5 @@ Fourth quarter results are due around February 9, 2027. I will compare them with
 ## Sources
 
 Robinhood, Interactive Brokers, Schwab and Coinbase filings, Robinhood monthly data, FINRA, OCC, the Federal Reserve, Benzinga and Yahoo Finance. Every link is in `HOOD_Database/data/sources.csv`. Market data belongs to its providers.
-
-## Disclosure
-
-I do not own any Robinhood shares or options. This is a student project for study, not investment advice. The estimates are my own and will change.
 
 Arjun Ramaswamy, Virginia Tech
