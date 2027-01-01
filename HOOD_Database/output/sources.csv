@@ -4,6 +4,7 @@ source_id,name,url
 3,"Robinhood monthly metrics workbook, November 2024",https://investors.robinhood.com/static-files/8a62e706-4217-4c19-906f-919a8187561f
 4,"Robinhood monthly metrics workbook, December 2023 (covers 2021 to 2023)",https://investors.robinhood.com/static-files/48fae85c-152d-4691-b082-3d3877c0ad67
 5,"Robinhood December 1 to 27 volumes, released December 30, 2026",https://investors.robinhood.com/static-files/459ca840-4a12-4c4a-ae1f-f5e177fb85ce
+6,"Robinhood monthly metrics workbook, March 2026 (monthly history from 2023)",https://investors.robinhood.com/static-files/7eb0f912-2e68-4b70-8189-bf221327d686
 10,"Robinhood 10-Q, 1Q26",https://www.sec.gov/Archives/edgar/data/1783879/000178387926000062/hood-20260331.htm
 11,"Robinhood 10-Q, 2Q26",https://www.sec.gov/Archives/edgar/data/1783879/000178387926000114/hood-20260630.htm
 12,"Robinhood 10-Q, 3Q26",https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm
@@ -27,7 +28,7 @@ source_id,name,url
 43,"Charles Schwab monthly activity report, November 2026",https://pressroom.aboutschwab.com/news-details/2026/Schwab-Reports-Monthly-Activity-Highlights-49e298a39/default.aspx
 44,"Federal Reserve, changes in the federal funds target",https://www.federalreserve.gov/monetarypolicy/openmarket.htm
 45,Benzinga earnings history (average analyst estimate before each report),https://www.benzinga.com/quote/HOOD/earnings
-46,"Yahoo Finance, weekly closes",https://finance.yahoo.com/quote/HOOD/history/
+46,"Yahoo Finance, daily closes",https://finance.yahoo.com/quote/HOOD/history/
 47,"SEC structured data, Interactive Brokers",https://data.sec.gov/api/xbrl/companyfacts/CIK0001381197.json
 48,"SEC structured data, Charles Schwab",https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json
 49,"SEC structured data, Coinbase",https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json
